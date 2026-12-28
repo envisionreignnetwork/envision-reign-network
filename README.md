@@ -29,3 +29,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 - [VAHired remote Customer Support Representative, worldwide, $500-$1,300/month, 0-2 years — closes 5 Jan 2027](https://www.envisionreignnetwork.online/2026/12/remote-jobs-nigerians-africans-vahired-notify-health-january-2027.html) — official apply: https://www.vahired.com/roles/customer-support-representative
 - [Notify Health remote Director of Program Innovation, MEL, $45,000-$90,000/year — closes 10 Jan 2027 23:59 WAT](https://www.envisionreignnetwork.online/2026/12/remote-jobs-nigerians-africans-vahired-notify-health-january-2027.html) — official apply: https://www.notifyhealth.org/careers/director-of-program-innovation-monitoring-evaluation-learning
+
+## Envision Spotlight — 28 December 2026
+
+- [Envision Spotlight: Pastor Dr Isaiah Keneze Eze — The Lie and the Truth About Tithing](https://www.envisionreignnetwork.online/2026/12/envision-spotlight-pastor-dr-isaiah.html) — Pastor Dr Isaiah Keneze Eze argues tithing to any church is the wrong destination, giving is voluntary, and ministers should not preach where they are not sent. Read, reflect, and share your view.
