@@ -19,3 +19,9 @@ Subscribe to the RSS feed for new posts and updates.
 ## Social
 
 Follow Envision Reign Network on social media for highlights and announcements.
+
+## Jobs
+
+- [BONGAS 24 energy jobs close TODAY 28 Dec 2026 in Kaduna and Lagos](https://www.envisionreignnetwork.online/2026/12/bongas-24-energy-jobs-close-today-kaduna-lagos-december-28-2026.html) — official apply: https://bongasynergy.com/careers
+- Zamfara 294 ICT/engineering/technical roles close 31 Dec 2026 11:59pm — recruitment.zamfara.gov.ng
+- Kaduna KADSUBEB 10,000 teachers close 3 Jan 2027 11:59pm — portal.subeb.kdsg.gov.ng (free, never pay)
