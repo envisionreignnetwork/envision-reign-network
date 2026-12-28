@@ -26,3 +26,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 - [BONGAS 24 energy jobs close TODAY 28 Dec 2026 in Kaduna and Lagos](https://www.envisionreignnetwork.online/2026/12/bongas-24-energy-jobs-close-today-kaduna-lagos-december-28-2026.html) — official apply: https://bongasynergy.com/careers
 - Zamfara 294 ICT/engineering/technical roles close 31 Dec 2026 11:59pm — recruitment.zamfara.gov.ng
 - Kaduna KADSUBEB 10,000 teachers close 3 Jan 2027 11:59pm — portal.subeb.kdsg.gov.ng (free, never pay)
+
+- [VAHired remote Customer Support Representative, worldwide, $500-$1,300/month, 0-2 years — closes 5 Jan 2027](https://www.envisionreignnetwork.online/2026/12/remote-jobs-nigerians-africans-vahired-notify-health-january-2027.html) — official apply: https://www.vahired.com/roles/customer-support-representative
+- [Notify Health remote Director of Program Innovation, MEL, $45,000-$90,000/year — closes 10 Jan 2027 23:59 WAT](https://www.envisionreignnetwork.online/2026/12/remote-jobs-nigerians-africans-vahired-notify-health-january-2027.html) — official apply: https://www.notifyhealth.org/careers/director-of-program-innovation-monitoring-evaluation-learning
