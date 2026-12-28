@@ -3,6 +3,7 @@ Envision Reign Network — blog, RSS and social content hub.
 
 ## Top Morning News — 28 December 2026
 
+- ['Locked and Loaded' — Trump Says US Struck Havana, Cuba Says 'Homeland or Death'](https://www.envisionreignnetwork.online/2026/12/locked-and-loaded-trump-says-us-struck.html)
 - [Amsterdam Said Everyone Is Welcome — Then the Church Got the Cancellation Call](https://www.envisionreignnetwork.online/2026/12/amsterdam-rai-river-church-cancellation-netherlands.html)
 - [OgunTEACh teaching jobs close today](https://www.envisionreignnetwork.online/2026/12/ogunteach-ogun-teaching-jobs-close-today-december-28-2026.html)
 - [Davido / Burna Boy / VeryDarkMan](https://www.envisionreignnetwork.online/2026/12/davido-burna-boy-peace-verydarkman-outside-door.html)
