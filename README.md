@@ -3,6 +3,7 @@ Envision Reign Network — blog, RSS and social content hub.
 
 ## Top News — 29 December 2026
 
+
 - [Oyedepo offering](https://www.envisionreignnetwork.online/2026/12/oyedepo-take-your-offering-home-bless-someone-in-need.html)
 - [Solomon Buchi / Pastor Bolaji](https://www.envisionreignnetwork.online/2026/12/blog-post_57.html)
 - [Tinubu no postponement 2027](https://www.envisionreignnetwork.online/2026/12/tinubu-no-postponement-2027-election-inec-commissioners.html)
@@ -40,6 +41,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 - [VAHired remote Customer Support Representative, worldwide, $500-$1,300/month, 0-2 years — closes 5 Jan 2027](https://www.envisionreignnetwork.online/2026/12/remote-jobs-nigerians-africans-vahired-notify-health-january-2027.html) — official apply: https://www.vahired.com/roles/customer-support-representative
 - [Notify Health remote Director of Program Innovation, MEL, $45,000-$90,000/year — closes 10 Jan 2027 23:59 WAT](https://www.envisionreignnetwork.online/2026/12/remote-jobs-nigerians-africans-vahired-notify-health-january-2027.html) — official apply: https://www.notifyhealth.org/careers/director-of-program-innovation-monitoring-evaluation-learning
+- [7 Remote Jobs Closing 5-15 January](https://www.envisionreignnetwork.online/2026/12/7-remote-jobs-closing-515-january-us.html) — IDLO Evaluation Expert (€33,000, 5 Jan), Consilient Business Development and War Child Education (8 Jan), Malteser MEAL (9 Jan), Amna Fundraising UK/Europe (£60k/£51k, 10 Jan), IRC Safeguarding US remote ($90-105k, 15 Jan), CIVICUS Complaints/Counselling (15 Jan, propose rate). Pay not stated for some roles; never pay to apply.
+
 
 ## Envision Spotlight — 28 December 2026
 
