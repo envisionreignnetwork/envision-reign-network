@@ -1,13 +1,24 @@
 # envision-reign-network
 Envision Reign Network — blog, RSS and social content hub.
 
+## Top News — 29 December 2026
+
+- [Oyedepo offering](https://www.envisionreignnetwork.online/2026/12/oyedepo-take-your-offering-home-bless-someone-in-need.html)
+- [Solomon Buchi / Pastor Bolaji](https://www.envisionreignnetwork.online/2026/12/blog-post_57.html)
+- [Tinubu no postponement 2027](https://www.envisionreignnetwork.online/2026/12/tinubu-no-postponement-2027-election-inec-commissioners.html)
+- [Young Thug Lagos](https://www.envisionreignnetwork.online/2026/12/young-thug-first-nigeria-show-lagos-detty-december-davido.html)
+- [WOFBEC 2027](https://www.envisionreignnetwork.online/2026/12/wofbec-2027-adeboye-selman-jerry-eze-orokpo-lagos-january-2.html)
+- [Jerry Eze favour](https://www.envisionreignnetwork.online/2026/12/jerry-eze-never-familiar-gods-favour-thanksgiving-2026-closes.html)
+- [Alpha Hour Ghana](https://www.envisionreignnetwork.online/2026/12/alpha-hour-convocation-accra-stadium-independence-square-elvis-agyemang.html)
+- [Kiir South Sudan](https://www.envisionreignnetwork.online/2026/12/kiir-launches-campaign-south-sudan-first-election-machar-off-ballot.html)
+
 ## Top Morning News — 28 December 2026
 
-- ['Locked and Loaded' — Trump Says US Struck Havana, Cuba Says 'Homeland or Death'](https://www.envisionreignnetwork.online/2026/12/locked-and-loaded-trump-says-us-struck.html)
-- [Amsterdam Said Everyone Is Welcome — Then the Church Got the Cancellation Call](https://www.envisionreignnetwork.online/2026/12/amsterdam-rai-river-church-cancellation-netherlands.html)
-- [OgunTEACh teaching jobs close today](https://www.envisionreignnetwork.online/2026/12/ogunteach-ogun-teaching-jobs-close-today-december-28-2026.html)
-- [Davido / Burna Boy / VeryDarkMan](https://www.envisionreignnetwork.online/2026/12/davido-burna-boy-peace-verydarkman-outside-door.html)
-- [Pastor Bolaji / Obinna released](https://www.envisionreignnetwork.online/2026/12/pastor-bolaji-pulpit-denial-obinna-freed-police.html)
+- ['Locked and Loaded' — Trump Says US Struck Havana, Cuba Says 'Homeland or Death'](https://www.envisionreignnetwork.online/2026/12/trump-locked-loaded-havana-cuba-homeland-or-death.html)
+- [Amsterdam Said Everyone Is Welcome — Then the Church Got the Cancellation Call](https://www.envisionreignnetwork.online/2026/12/amsterdam-church-cancellation-call.html)
+- [OgunTEACh teaching jobs close today](https://www.envisionreignnetwork.online/2026/12/ogunteach-ogun-teachers-recruitment-closes-today.html)
+- [Davido / Burna Boy / VeryDarkMan](https://www.envisionreignnetwork.online/2026/12/davido-burna-boy-verydarkman.html)
+- [Pastor Bolaji / Obinna released](https://www.envisionreignnetwork.online/2026/12/pastor-bolaji-pulpit-obinna-released.html)
 
 ## Blog
 
