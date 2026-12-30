@@ -60,3 +60,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Spotlight — 30 December 2026:** [Envision Spotlight: Pastor Dr Isaiah Keneze Eze — Too Quick to Judge the Faith of People After A Child Called Stay](https://www.envisionreignnetwork.online/2026/12/envision-spotlight-isaiah-keneze-eze-child-called-stay-judge-faith.html) — Pastor Dr Isaiah Keneze Eze on judging parents' faith, desperation, discipleship and knowing God personally.
+
+
+**Envision Highlight — 30 December 2026:** [Cardinal Cristobal Lopez Romero Steps Down As Rabat Archbishop After Five Women Accuse Him — Pope Leo Accepts Resignation, He Denies All](https://www.envisionreignnetwork.online/2026/12/blog-post_47.html) — Pope Leo XIV has accepted Cardinal Lopez Romero's resignation as Archbishop of Rabat, with no reason given in Rome's bulletin. Envision Reign Network reports the allegations by at least five women as allegations, gives his denial and cooperation in full, and asks whether the investigation result should be published whatever it finds. Mario Leon Dorado succeeds him.
