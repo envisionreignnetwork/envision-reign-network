@@ -47,3 +47,4 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Envision Spotlight — 28 December 2026
 
 - [Envision Spotlight: Pastor Dr Isaiah Keneze Eze — The Lie and the Truth About Tithing](https://www.envisionreignnetwork.online/2026/12/envision-spotlight-pastor-dr-isaiah.html) — Pastor Dr Isaiah Keneze Eze argues tithing to any church is the wrong destination, giving is voluntary, and ministers should not preach where they are not sent. Read, reflect, and share your view.
+- [Ahmed Musa Kano Pillars farewell turns on NPFL board before Nepal move](https://www.envisionreignnetwork.online/2026/12/ahmed-musa-kano-pillars-npfl-board-nepal.html) — Ahmed Musa's Kano Pillars farewell is now tied to an NPFL board decision before a possible move to Nepal, in Envision Reign Network's latest highlight.
