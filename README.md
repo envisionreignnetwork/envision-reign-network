@@ -63,3 +63,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Highlight — 30 December 2026:** [Cardinal Cristobal Lopez Romero Steps Down As Rabat Archbishop After Five Women Accuse Him — Pope Leo Accepts Resignation, He Denies All](https://www.envisionreignnetwork.online/2026/12/blog-post_47.html) — Pope Leo XIV has accepted Cardinal Lopez Romero's resignation as Archbishop of Rabat, with no reason given in Rome's bulletin. Envision Reign Network reports the allegations by at least five women as allegations, gives his denial and cooperation in full, and asks whether the investigation result should be published whatever it finds. Mario Leon Dorado succeeds him.
+
+
+**Envision Highlight — 30 December 2026:** [Cyril Ramaphosa NSFAS Crisis: South Africa Must Find R12.8 Billion or 230,000 New Students Face 2027 Funding Shock](https://www.envisionreignnetwork.online/2026/12/cyril-ramaphosa-nsfas-r128-billion-south-africa-students-2027.html) — Envision Reign Network reports South Africa's scramble to find about R12.8 billion for NSFAS in 2027, the February budget test, and what 230,000 new students are waiting to hear.
