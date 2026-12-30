@@ -66,3 +66,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Highlight — 30 December 2026:** [Cyril Ramaphosa NSFAS Crisis: South Africa Must Find R12.8 Billion or 230,000 New Students Face 2027 Funding Shock](https://www.envisionreignnetwork.online/2026/12/cyril-ramaphosa-nsfas-r128-billion-south-africa-students-2027.html) — Envision Reign Network reports South Africa's scramble to find about R12.8 billion for NSFAS in 2027, the February budget test, and what 230,000 new students are waiting to hear.
+
+
+**Envision Highlight — 30 December 2026:** [Nana Ayew Afriye Wants Power To Shut Nuisance Churches After Prophet Kofi Oduro Anti-Christ NPP Remark Shocks Ghana](https://www.envisionreignnetwork.online/2026/12/nana-ayew-afriye-nuisance-churches-shut-kofi-oduro-anti-christ-npp-ghana.html) — Envision Reign Network examines calls for an autonomous body to suspend or shut churches in Ghana, the unverified full context of the reported anti-Christ NPP remark, religious freedom, and a church-led accountability solution with due process.
