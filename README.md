@@ -54,3 +54,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Highlight — 30 December 2026:** [Victor Moses Kaysar Exit: Super Eagles Star Forced Out As Contract Ends December 31](https://www.envisionreignnetwork.online/2026/12/victor-moses-kaysar-exit-contract-december-31-kazakhstan.html) — Victor Moses must leave Kaysar FK when his contract ends on 31 December because relegation to a division that bars foreign players makes a stay impossible. Envision Reign Network separates reported Kazakhstan interest from the Georgia denial by Torpedo Kutaisi and asks where the 36-year-old former Super Eagles winger should go next.
+
+
+**Envision Highlight — 30 December 2026:** [Paul Mukairu: Bursaspor Launch €1.2 Million Bid for Nigerian Winger at Pogoń Szczecin - Will Poland Let Him Go?](https://www.envisionreignnetwork.online/2026/12/paul-mukairu-bursaspor-12-million-bid-pogon-szczecin-nigerian-winger.html) — Envision Reign Network reports Bursaspor's reported €1.2 million bid to bring Nigerian winger Paul Mukairu back to Turkey from Pogoń Szczecin, and asks whether he should return or stay in Poland.
