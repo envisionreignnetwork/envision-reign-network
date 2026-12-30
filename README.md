@@ -3,6 +3,8 @@ Envision Reign Network — blog, RSS and social content hub.
 
 
 
+
+
 ## Top News — 29 December 2026
 
 
@@ -69,3 +71,4 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Highlight — 30 December 2026:** [Nana Ayew Afriye Wants Power To Shut Nuisance Churches After Prophet Kofi Oduro Anti-Christ NPP Remark Shocks Ghana](https://www.envisionreignnetwork.online/2026/12/nana-ayew-afriye-nuisance-churches-shut-kofi-oduro-anti-christ-npp-ghana.html) — Envision Reign Network examines calls for an autonomous body to suspend or shut churches in Ghana, the unverified full context of the reported anti-Christ NPP remark, religious freedom, and a church-led accountability solution with due process.
+**Envision Highlight — 30 December 2026:** [Bola Tinubu Knocks Peter Obi, Atiku Abubakar, Seyi Makinde Over 'Empty Promises'](https://www.envisionreignnetwork.online/2026/12/bola-tinubu-knocks-peter-obi-atiku-abubakar-seyi-makinde-empty-promises-abuja.html) — At an Abuja interchange commissioning near Games Village, President Tinubu, represented by SGF George Akume, accused the opposition candidates of empty rhetoric and divisive narratives. Envision Reign Network presents his claim fairly, then asks the questions Nigerians are raising back on living costs, electricity and security, with a right of reply for Obi, Atiku and Makinde.
