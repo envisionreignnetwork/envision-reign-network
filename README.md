@@ -57,3 +57,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Highlight — 30 December 2026:** [Paul Mukairu: Bursaspor Launch €1.2 Million Bid for Nigerian Winger at Pogoń Szczecin - Will Poland Let Him Go?](https://www.envisionreignnetwork.online/2026/12/paul-mukairu-bursaspor-12-million-bid-pogon-szczecin-nigerian-winger.html) — Envision Reign Network reports Bursaspor's reported €1.2 million bid to bring Nigerian winger Paul Mukairu back to Turkey from Pogoń Szczecin, and asks whether he should return or stay in Poland.
+
+
+**Envision Spotlight — 30 December 2026:** [Envision Spotlight: Pastor Dr Isaiah Keneze Eze — Too Quick to Judge the Faith of People After A Child Called Stay](https://www.envisionreignnetwork.online/2026/12/envision-spotlight-isaiah-keneze-eze-child-called-stay-judge-faith.html) — Pastor Dr Isaiah Keneze Eze on judging parents' faith, desperation, discipleship and knowing God personally.
