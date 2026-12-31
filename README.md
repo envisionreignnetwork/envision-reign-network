@@ -106,3 +106,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [Atiku Abubakar, Rotimi Amaechi Assassination Probe: IGP Team Lands Rivers, Who Fired At ADC Convoy?](https://www.envisionreignnetwork.online/2026/12/atiku-abubakar-rotimi-amaechi-assassination-probe-igp-team-rivers-adc.html) — Envision Reign Network reports that an FCID team led by CP Victor Erivwode arrived in Port Harcourt on 30 December 2026 to investigate alleged attacks on Atiku Abubakar and Rotimi Amaechi, separating verified probe steps from unproven allegations and calling for a peaceful election.
+
+
+## Latest Highlight — 31 December 2026
+- [Central Bank of Nigeria CBN 2027 outlook: 5.13% growth and 12.64% inflation projected, with reserves seen at $58.49 billion — Envision Reign Network asks whether Nigerians will feel it in food prices, jobs and the naira, or whether these remain paper figures](https://www.envisionreignnetwork.online/2026/12/central-bank-nigeria-cbn-2027-outlook-513-growth-1264-inflation-5849bn-reserves.html)
