@@ -120,3 +120,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [Donald Trump Bans US Money Transfers to Somalia: Families Cut Off From Food and Medicine Money as $3 Billion Lifeline Shakes](https://www.envisionreignnetwork.online/2026/12/donald-trump-bans-us-money-transfers-somalia-family-remittances.html) — Envision Reign Network examines the 30 December executive order, the lack of a general family-remittance exemption from 31 December, Somali warnings over food and medicine money, and whether licensed monitored channels can protect families while blocking terror finance.
+
+
+## Latest Highlight — 31 December 2026
+- [W.F. Kumuyi: No Danger, No Sudden Death — December Crossover Shield Into 2027 for Nigeria](https://www.envisionreignnetwork.online/2026/12/wf-kumuyi-no-danger-no-sudden-death-december-crossover-2027-nigeria.html) — Envision Reign Network shares Pastor W.F. Kumuyi's crossover prayer of divine protection over Nigeria, asking what it means to cross into 2027 trusting God rather than fear.
