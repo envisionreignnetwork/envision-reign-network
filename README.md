@@ -102,3 +102,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [NCDC Lassa Fever Deaths Rise to 288 in Nigeria](https://www.envisionreignnetwork.online/2026/12/ncdc-lassa-fever-288-deaths-nigeria-1294-confirmed-cases.html) — Envision Reign Network examines the NCDC figures reported by Premium Times and Vanguard: 288 deaths from 1,294 confirmed cases, a 22.3 percent fatality rate, and why late arrival for care in hotspot states such as Ondo, Bauchi, Taraba, Edo and Benue remains the urgent warning.
+
+
+## Latest Highlight — 31 December 2026
+- [Atiku Abubakar, Rotimi Amaechi Assassination Probe: IGP Team Lands Rivers, Who Fired At ADC Convoy?](https://www.envisionreignnetwork.online/2026/12/atiku-abubakar-rotimi-amaechi-assassination-probe-igp-team-rivers-adc.html) — Envision Reign Network reports that an FCID team led by CP Victor Erivwode arrived in Port Harcourt on 30 December 2026 to investigate alleged attacks on Atiku Abubakar and Rotimi Amaechi, separating verified probe steps from unproven allegations and calling for a peaceful election.
