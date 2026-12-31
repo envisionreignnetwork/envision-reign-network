@@ -98,3 +98,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [Cooper Flagg, Dallas Mavericks, Miami Heat: How Did a Hurt Arm Produce a 39-Point Triple-Double?](https://www.envisionreignnetwork.online/2026/12/cooper-flagg-dallas-mavericks-miami-heat-39-point-triple-double.html) — Cooper Flagg recorded 39 points, 11 rebounds and 10 assists as Dallas beat Miami 115-99 for a fifth straight win, using his injured right arm to set up a three-pointer and complete his second career triple-double. Dallas now await word on his arm injury.
+
+
+## Latest Highlight — 31 December 2026
+- [NCDC Lassa Fever Deaths Rise to 288 in Nigeria](https://www.envisionreignnetwork.online/2026/12/ncdc-lassa-fever-288-deaths-nigeria-1294-confirmed-cases.html) — Envision Reign Network examines the NCDC figures reported by Premium Times and Vanguard: 288 deaths from 1,294 confirmed cases, a 22.3 percent fatality rate, and why late arrival for care in hotspot states such as Ondo, Bauchi, Taraba, Edo and Benue remains the urgent warning.
