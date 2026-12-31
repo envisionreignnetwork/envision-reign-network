@@ -5,6 +5,8 @@ Envision Reign Network — blog, RSS and social content hub.
 
 
 
+
+
 ## Top News — 29 December 2026
 
 
@@ -90,3 +92,5 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 **Envision Highlight — 31 December 2026:** [Opeyemi Famakin Pastor Bolaji Idowu Callistus Obinna: Nigerians Judge Big Names Harder, Food Critic Says](https://www.envisionreignnetwork.online/2026/12/opeyemi-famakin-pastor-bolaji-idowu-callistus-obinna-nigerians-judge.html) — Envision Reign Network examines Opeyemi Famakin's claim that Nigerians judge Pastor Bolaji Idowu harder than Callistus Obinna, separates allegation from denial, and calls for the Harvesters review and Lagos Police investigation to finish and publish their outcome.
+## Latest Highlight — 31 December 2026
+- [Peter Obi in Uromi: 'You Are Not Electing My Wife or My Children, I Will Be in Charge'](https://www.envisionreignnetwork.online/2026/12/peter-obi-uromi-not-electing-wife-children-in-charge-202.html) — In Uromi, Edo State, on 30 December 2026, Peter Obi promised that nobody would speak for him and voters should hold him, not his wife or children, responsible if elected. Envision Reign Network examines who he may have been warning, the accountability case, and the right of reply for President Bola Tinubu, his family and the APC.
