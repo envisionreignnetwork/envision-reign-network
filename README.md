@@ -117,3 +117,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [Donald Trump Bans Chinese Cars in America for 15 Years Until 2042 as Beijing Fires Back](https://www.envisionreignnetwork.online/2026/12/donald-trump-bans-chinese-cars-america-15-years-2042-beijing.html) — Envision Reign Network examines Trump's Connected Vehicle Security Act, Beijing's furious reply, and whether the ban protects US jobs and data or simply fears cheaper Chinese cars.
+
+## Latest Highlight — 31 December 2026
+- [Donald Trump Bans US Money Transfers to Somalia: Families Cut Off From Food and Medicine Money as $3 Billion Lifeline Shakes](https://www.envisionreignnetwork.online/2026/12/donald-trump-bans-us-money-transfers-somalia-family-remittances.html) — Envision Reign Network examines the 30 December executive order, the lack of a general family-remittance exemption from 31 December, Somali warnings over food and medicine money, and whether licensed monitored channels can protect families while blocking terror finance.
