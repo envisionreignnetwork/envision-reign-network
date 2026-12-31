@@ -87,3 +87,6 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 31 December 2026
 
 - [Jeremiah Fufeyin Imo Plane Crash Prophecy Claim: White and Red Aircraft, Four Dead — Warning or After-the-Fact?](https://www.envisionreignnetwork.online/2026/12/jeremiah-fufeyin-imo-plane-crash-prophecy-claim-xejet.html) — Envision Reign Network examines Fufeyin's claim that a December 13 warning preceded the XEJet crash, defending genuine prophetic prayer while insisting every prophecy be tested and grieving families never be treated as content.
+
+
+**Envision Highlight — 31 December 2026:** [Opeyemi Famakin Pastor Bolaji Idowu Callistus Obinna: Nigerians Judge Big Names Harder, Food Critic Says](https://www.envisionreignnetwork.online/2026/12/opeyemi-famakin-pastor-bolaji-idowu-callistus-obinna-nigerians-judge.html) — Envision Reign Network examines Opeyemi Famakin's claim that Nigerians judge Pastor Bolaji Idowu harder than Callistus Obinna, separates allegation from denial, and calls for the Harvesters review and Lagos Police investigation to finish and publish their outcome.
