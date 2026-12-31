@@ -64,6 +64,9 @@ Follow Envision Reign Network on social media for highlights and announcements.
 **Envision Highlight — 30 December 2026:** [Victor Moses Kaysar Exit: Super Eagles Star Forced Out As Contract Ends December 31](https://www.envisionreignnetwork.online/2026/12/victor-moses-kaysar-exit-contract-december-31-kazakhstan.html) — Victor Moses must leave Kaysar FK when his contract ends on 31 December because relegation to a division that bars foreign players makes a stay impossible. Envision Reign Network separates reported Kazakhstan interest from the Georgia denial by Torpedo Kutaisi and asks where the 36-year-old former Super Eagles winger should go next.
 
 
+## Latest Highlight — 31 December 2026
+- [Daniel Tanimawo Warns INEC Engineers Over 2027 Server, Says Private IP Starts 102 Ends 127](https://www.envisionreignnetwork.online/2026/12/daniel-tanimawo-inec-engineers-2027-server-ip-102-127-no-glitch.html) — “I am watching them 24/7”: supporters hail a protector of votes, sceptics question the claim, and INEC has a right of reply.
+
 **Envision Highlight — 30 December 2026:** [Jimmy Odukoya, John Odukoya Fountain of Life Video: Did Taiwo Really Ask for It to Be Deleted?](https://www.envisionreignnetwork.online/2026/12/jimmy-john-odukoya-fountain-of-life-video.html) — John Odukoya disputes the claim that the late Taiwo Odukoya ordered the succession video deleted, while Jimmy's side maintains its account. Envision Reign Network presents both sides, calls for unity, and asks whether the records should be made public.
 
 
