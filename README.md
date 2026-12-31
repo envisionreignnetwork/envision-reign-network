@@ -110,3 +110,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [Central Bank of Nigeria CBN 2027 outlook: 5.13% growth and 12.64% inflation projected, with reserves seen at $58.49 billion — Envision Reign Network asks whether Nigerians will feel it in food prices, jobs and the naira, or whether these remain paper figures](https://www.envisionreignnetwork.online/2026/12/central-bank-nigeria-cbn-2027-outlook-513-growth-1264-inflation-5849bn-reserves.html)
+
+
+## Latest Highlight — 31 December 2026
+- [Donald Trump Bans Chinese Cars in America for 15 Years Until 2042 as Beijing Fires Back](https://www.envisionreignnetwork.online/2026/12/donald-trump-bans-chinese-cars-america-15-years-2042-beijing.html) — Envision Reign Network examines Trump's Connected Vehicle Security Act, Beijing's furious reply, and whether the ban protects US jobs and data or simply fears cheaper Chinese cars.
