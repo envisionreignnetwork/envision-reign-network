@@ -152,3 +152,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Central Bank of Nigeria CBN Projects ₦21.18 Trillion Fresh Borrowing in 2027 as Election Spending Warning Sounds](https://www.envisionreignnetwork.online/2027/01/central-bank-nigeria-cbn-2118-trillion-fresh-borrowing-2027-election-spending-warning.html) — Envision Reign Network examines the CBN's 2027 outlook: ₦21.18 trillion in projected fresh borrowing, a warning that election spending, debt service and wage demands could strain fiscal sustainability, and the reassurance that debt-to-GDP is still projected below the 60% threshold.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Joshua Iginla 2027 Prophecy: 'The Powerful Will Become Powerless' As Champions Royal Assembly Enters Mysterious Year](https://www.envisionreignnetwork.online/2027/01/joshua-iginla-2027-prophecy-powerful-become-powerless-champions-royal-assembly.html) — Envision Reign Network reports Pastor Joshua Iginla's crossover declaration in Kubwa, Abuja: a mysterious 2027 in which systems shake, the powerful are humbled, the overlooked rise, betrayal is warned against, and believers are called to test every prophecy by Scripture.
