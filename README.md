@@ -218,3 +218,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Pope Leo XIV First Mass 2027: Power And Technology Cannot Save The World, Fight Modern Slavery](https://www.envisionreignnetwork.online/2027/01/pope-leo-xiv-first-mass-2027-power-technology-salvation-modern-slavery.html) — Envision Reign Network reports Pope Leo XIV's first Mass of 2027, warning that power and technology cannot save the world and calling believers to confront modern slavery with faith, dignity and practical compassion.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Prestonwood Baptist Church Jack Graham Defends AI Nativity Video: 'No Machine Wrote the Story, Matthew Did'](https://www.envisionreignnetwork.online/2027/01/prestonwood-baptist-jack-graham-ai-nativity-video-christmas-eve-texas.html) — Envision Reign Network reports Prestonwood's defence of its Christmas Eve AI Nativity film, Jeremiah Johnston's reply that the pictures served Scripture, and the wider church debate on transparency, worship and whether new tools exalt Christ.
