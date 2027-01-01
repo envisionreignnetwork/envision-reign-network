@@ -132,3 +132,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Paul Enenche Dunamis Open Heavens 2027: Eight Declarations Over Nigeria at Abuja Crossover](https://www.envisionreignnetwork.online/2027/01/paul-enenche-dunamis-open-heavens-2027-crossover-abuja-eight-declarations.html) — Envision Reign Network reports Dr Paul Enenche declaring 2027 a year of Open Heavens at the Dunamis Abuja crossover, with eight declarations from restoration to the finisher's mantle, prayers against bloodshed in Nigeria, and a challenge to repair broken altars rather than treat prophecy as an excuse for laziness or corruption.
+
+
+## Latest Highlight — 1 January 2027
+- [Pastor Chris Oyakhilome Declares 2027 Year of Preservation: Christ Embassy New Year's Eve Word](https://www.envisionreignnetwork.online/2027/01/pastor-chris-oyakhilome-2027-year-of-preservation-christ-embassy-loveworld.html) — Envision Reign Network reports Pastor Chris naming 2027 the Year of Preservation at the Christ Embassy / LoveWorld New Year's Eve service, with the confession “I am preserved, protected and reserved for special use,” its Scriptures, and practical ways to guard health, family, savings and prayer in the new year.
