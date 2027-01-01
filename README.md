@@ -223,3 +223,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Prestonwood Baptist Church Jack Graham Defends AI Nativity Video: 'No Machine Wrote the Story, Matthew Did'](https://www.envisionreignnetwork.online/2027/01/prestonwood-baptist-jack-graham-ai-nativity-video-christmas-eve-texas.html) — Envision Reign Network reports Prestonwood's defence of its Christmas Eve AI Nativity film, Jeremiah Johnston's reply that the pictures served Scripture, and the wider church debate on transparency, worship and whether new tools exalt Christ.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Bola Tinubu Katsina APC rally crowd shouts 'No, Bamayi'](https://www.envisionreignnetwork.online/2027/01/bola-tinubu-katsina-apc-rally-crowd-no-bamayi-we-dont-want-2027.html) — Envision Reign Network reports the viral Katsina moment when an APC rally crowd rejected another Tinubu term for 2027, what Bamayi means, the NDC signs reported, the other side from APC New Year messages, and why voters must collect PVCs and guard votes peacefully.
