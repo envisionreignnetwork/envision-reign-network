@@ -124,3 +124,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 31 December 2026
 - [W.F. Kumuyi: No Danger, No Sudden Death — December Crossover Shield Into 2027 for Nigeria](https://www.envisionreignnetwork.online/2026/12/wf-kumuyi-no-danger-no-sudden-death-december-crossover-2027-nigeria.html) — Envision Reign Network shares Pastor W.F. Kumuyi's crossover prayer of divine protection over Nigeria, asking what it means to cross into 2027 trusting God rather than fear.
+
+
+## Latest Highlight — 1 January 2027
+- [Bola Tinubu Declares Golden Era, Raises Tax-Free Income to ₦1.2 Million](https://www.envisionreignnetwork.online/2027/01/bola-tinubu-golden-era-tax-free-income-12-million-nigeria-2027.html) — Envision Reign Network examines President Tinubu's New Year promise of tax relief, investment and credible 2027 elections, and asks whether relief will reach Nigerian families in food prices, jobs and security.
