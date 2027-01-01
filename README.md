@@ -191,3 +191,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [DR Congo And M23 Rebel Alliance Agree One Month Humanitarian Pause, But Ituri Ebola Zone Left Out](https://www.envisionreignnetwork.online/2027/01/dr-congo-m23-rebel-alliance-humanitarian-pause-ituri-ebola.html) — Envision Reign Network reports the one-month humanitarian pause agreed in Doha from 31 December 2026, the aid routes it should open in North and South Kivu, and why leaving Ituri's Ebola zone outside still puts families and health workers at risk.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Emma Isong 2027 Prophecies: 'Pray for Fubara', Elections Like Wind Settling in Seven Days](https://www.envisionreignnetwork.online/2027/01/emma-isong-2027-prophecies-pray-fubara-elections-wind-seven-days.html) — Envision Reign Network reports Archbishop Emma Isong's Calabar Passover Night declarations: pray for Governor Siminalayi Fubara, elections blowing like wind yet settling in seven days, green as colour of the year, Matthew as scripture, and grills-and-fries as business of the year, tested with Scripture and balance.
