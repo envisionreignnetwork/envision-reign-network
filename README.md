@@ -58,6 +58,10 @@ Follow Envision Reign Network on social media for highlights and announcements.
 - [Morayo Brown Pastor Bolaji Idowu PFN Investigation: 'I Will Not Judge Anyone Yet' as Nigeria Debates Her 'Here To Stay' Claim](https://www.envisionreignnetwork.online/2026/12/morayo-brown-pastor-bolaji-idowu-pfn-investigation-here-to-stay-nigeria.html) — Morayo Brown says she will not judge Pastor Bolaji Idowu until PFN completes a proper investigation, while her 'here to stay' comment sparks a fierce Nigeria church debate on due process, dignity and Scripture.
 
 - [Ahmed Musa Kano Pillars farewell turns on NPFL board before Nepal move](https://www.envisionreignnetwork.online/2026/12/ahmed-musa-kano-pillars-npfl-board-nepal.html) — Ahmed Musa's Kano Pillars farewell is now tied to an NPFL board decision before a possible move to Nepal, in Envision Reign Network's latest highlight.
+
+
+## Latest Highlight — 1 January 2027
+- [Donald Trump Cuba Crackdown: 1954 Communist Control Act Revived Against Castro Supporters in America](https://www.envisionreignnetwork.online/2027/01/blog-post_226.html) — Envision Reign Network examines the revival of the 1954 Communist Control Act in Donald Trump's Cuba crackdown and what it could mean for Castro supporters in America.
 <br><br>**Envision Highlight — 30 December 2026:** [Brian Carn Kingdom City Charlotte Surprise Return: Still A Federal Inmate, But Planning To Preach New Year's Eve?](https://www.envisionreignnetwork.online/2026/12/brian-carn-kingdom-city-charlotte-surprise-return-federal-.html) — Envision Reign Network looks at Brian Carn's surprise Charlotte return, why he sang rather than preached, and the questions surrounding the planned Watch Night service.
 
 
