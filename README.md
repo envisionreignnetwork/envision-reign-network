@@ -162,3 +162,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Bola Tinubu Promises Warri, Port Harcourt Refineries Will Resume, $50 Billion Deep Offshore Investment Coming — Will Nigerians Finally Feel It in 2027?](https://www.envisionreignnetwork.online/2027/01/bola-tinubu-warri-port-harcourt-refineries-resume-50-billion-deep-offshore-akk-gas-abuja-2027.html) — Envision Reign Network examines President Tinubu's New Year assurance that Warri and Port Harcourt refineries will resume in 2027, the expected $50 billion deep offshore investment, and first AKK gas to Abuja, separating delivered milestones from promises still to be proven in homes.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Johnson Suleman 27 Prophecies for 2027: 'It Will Happen', Floodgate of Blessing, No Empty Tank](https://www.envisionreignnetwork.online/2027/01/johnson-suleman-27-prophecies-2027-it-will-happen-omega-fire-ministries.html) — Envision Reign Network reports Apostle Johnson Suleman's Omega Fire Ministries crossover declarations for 2027, from open doors and family peace to no spiritual empty tank, with Scripture testing and balance.
