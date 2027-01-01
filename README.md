@@ -140,3 +140,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Wale Oke PFN Warns Nigerians: Do Not Trade Your Future for Small Money in 2027 Election](https://www.envisionreignnetwork.online/2027/01/wale-oke-pfn-warns-nigerians-do-not-trade-future-2027-election-vote-wisely.html) — Envision Reign Network reports Archbishop Francis Wale Oke and PFN urging Nigerians to get their PVC, vote wisely, demand INEC fairness, and refuse small money, while pressing Bola Tinubu's government on security, hardship and the N69.38 trillion 2027 budget.
+
+
+## Latest Highlight — 1 January 2027
+- [Donald Trump Ends AGOA for South Africa and Rwanda — 62,000 Jobs at Risk as Nigeria Watches the Warning](https://www.envisionreignnetwork.online/2027/01/donald-trump-ends-agoa-south-africa-rwanda-jobs-nigeria-warning.html) — Envision Reign Network reports duty-free US access ending for South Africa and Rwanda, the jobs warning for exporters, Ramaphosa's response, and why Nigeria should treat the move as a political warning.
