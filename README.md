@@ -211,3 +211,10 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Adewole Adebayo Says INEC Is in Bondage Under Bola Tinubu as 55 SDP Candidates Vanish Before 2027 Election](https://www.envisionreignnetwork.online/2027/01/adewole-adebayo-inec-bondage-bola-tinubu-sdp-55-candidates-2027.html) — Envision Reign Network reports Adewole Adebayo's warning that INEC is in bondage under Bola Tinubu, as questions grow over 55 SDP candidates and what their disappearance means for a free, fair and transparent 2027 election.
+
+
+
+
+## Latest Highlight — 1 January 2027
+
+- [Pope Leo XIV First Mass 2027: Power And Technology Cannot Save The World, Fight Modern Slavery](https://www.envisionreignnetwork.online/2027/01/pope-leo-xiv-first-mass-2027-power-technology-salvation-modern-slavery.html) — Envision Reign Network reports Pope Leo XIV's first Mass of 2027, warning that power and technology cannot save the world and calling believers to confront modern slavery with faith, dignity and practical compassion.
