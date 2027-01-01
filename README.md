@@ -148,3 +148,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Pastor Bolaji Idowu Steps Down Claim Rocks Harvesters As Pamilerin Adegoke Explains Crossover Absence](https://www.envisionreignnetwork.online/2027/01/pastor-bolaji-idowu-steps-down-harvesters-pamilerin-adegoke-crossover-absence.html) — Envision Reign Network reports Pamilerin Adegoke's claim linking Pastor Bolaji Idowu's Harvesters crossover absence to an alleged step-down and handover to the board, while stressing the church is yet to speak officially and calling for truth, due process and prayer.
+
+
+## Latest Highlight — 1 January 2027
+- [Central Bank of Nigeria CBN Projects ₦21.18 Trillion Fresh Borrowing in 2027 as Election Spending Warning Sounds](https://www.envisionreignnetwork.online/2027/01/central-bank-nigeria-cbn-2118-trillion-fresh-borrowing-2027-election-spending-warning.html) — Envision Reign Network examines the CBN's 2027 outlook: ₦21.18 trillion in projected fresh borrowing, a warning that election spending, debt service and wage demands could strain fiscal sustainability, and the reassurance that debt-to-GDP is still projected below the 60% threshold.
