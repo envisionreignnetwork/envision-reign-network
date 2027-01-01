@@ -196,3 +196,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Emma Isong 2027 Prophecies: 'Pray for Fubara', Elections Like Wind Settling in Seven Days](https://www.envisionreignnetwork.online/2027/01/emma-isong-2027-prophecies-pray-fubara-elections-wind-seven-days.html) — Envision Reign Network reports Archbishop Emma Isong's Calabar Passover Night declarations: pray for Governor Siminalayi Fubara, elections blowing like wind yet settling in seven days, green as colour of the year, Matthew as scripture, and grills-and-fries as business of the year, tested with Scripture and balance.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Kenya inflation 7.7% December 2026 transport 18.3% food 10.8% matatu fares](https://www.envisionreignnetwork.online/2027/01/kenya-inflation-77-percent-december-2026-transport-183-food-108-matatu.html) — Envision Reign Network reports KNBS figures showing Kenya's annual inflation at 7.7% in December 2026, with transport up 18.3% and food up 10.8% year-on-year, and town-to-town matatu fares biting households entering 2027 even as petrol eased.
