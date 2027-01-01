@@ -144,3 +144,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Donald Trump Ends AGOA for South Africa and Rwanda — 62,000 Jobs at Risk as Nigeria Watches the Warning](https://www.envisionreignnetwork.online/2027/01/donald-trump-ends-agoa-south-africa-rwanda-jobs-nigeria-warning.html) — Envision Reign Network reports duty-free US access ending for South Africa and Rwanda, the jobs warning for exporters, Ramaphosa's response, and why Nigeria should treat the move as a political warning.
+
+
+## Latest Highlight — 1 January 2027
+- [Pastor Bolaji Idowu Steps Down Claim Rocks Harvesters As Pamilerin Adegoke Explains Crossover Absence](https://www.envisionreignnetwork.online/2027/01/pastor-bolaji-idowu-steps-down-harvesters-pamilerin-adegoke-crossover-absence.html) — Envision Reign Network reports Pamilerin Adegoke's claim linking Pastor Bolaji Idowu's Harvesters crossover absence to an alleged step-down and handover to the board, while stressing the church is yet to speak officially and calling for truth, due process and prayer.
