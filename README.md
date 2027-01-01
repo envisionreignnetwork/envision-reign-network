@@ -157,3 +157,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Joshua Iginla 2027 Prophecy: 'The Powerful Will Become Powerless' As Champions Royal Assembly Enters Mysterious Year](https://www.envisionreignnetwork.online/2027/01/joshua-iginla-2027-prophecy-powerful-become-powerless-champions-royal-assembly.html) — Envision Reign Network reports Pastor Joshua Iginla's crossover declaration in Kubwa, Abuja: a mysterious 2027 in which systems shake, the powerful are humbled, the overlooked rise, betrayal is warned against, and believers are called to test every prophecy by Scripture.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Bola Tinubu Promises Warri, Port Harcourt Refineries Will Resume, $50 Billion Deep Offshore Investment Coming — Will Nigerians Finally Feel It in 2027?](https://www.envisionreignnetwork.online/2027/01/bola-tinubu-warri-port-harcourt-refineries-resume-50-billion-deep-offshore-akk-gas-abuja-2027.html) — Envision Reign Network examines President Tinubu's New Year assurance that Warri and Port Harcourt refineries will resume in 2027, the expected $50 billion deep offshore investment, and first AKK gas to Abuja, separating delivered milestones from promises still to be proven in homes.
