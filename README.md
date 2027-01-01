@@ -206,3 +206,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Benjamin Mbonu Bride Assembly Prophecy: New Party Will Take Power From Bola Tinubu APC in 2027?](https://www.envisionreignnetwork.online/2027/01/benjamin-mbonu-bride-assembly-prophecy-new-party-take-power-tinubu-apc-2027.html) — Envision Reign Network reports Prophet Benjamin Mbonu's Lagos crossover declaration of a "new Nigeria" and a new party taking power from the APC in 2027, noting he named no specific party or person, with Scripture balance on testing prophecy and right of reply.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Adewole Adebayo Says INEC Is in Bondage Under Bola Tinubu as 55 SDP Candidates Vanish Before 2027 Election](https://www.envisionreignnetwork.online/2027/01/adewole-adebayo-inec-bondage-bola-tinubu-sdp-55-candidates-2027.html) — Envision Reign Network reports Adewole Adebayo's warning that INEC is in bondage under Bola Tinubu, as questions grow over 55 SDP candidates and what their disappearance means for a free, fair and transparent 2027 election.
