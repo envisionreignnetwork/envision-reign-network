@@ -181,3 +181,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Gabriel Suswam EFCC Heads to Supreme Court After Court of Appeal Clears Ex-Benue Governor in ₦3.1 Billion Case](https://www.envisionreignnetwork.online/2027/01/gabriel-suswam-efcc-supreme-court-appeal-clears-benue-31-billion-case.html) — Envision Reign Network explains the split outcome: Suswam cleared on the counts against him, Omodachi Okolobia still facing counts 8-11, and the EFCC vowing a Supreme Court challenge over alleged Benue share proceeds.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Ejike Mbaka Begs Bola Tinubu Release Nnamdi Kanu Before 2027 Election: 'He Is Our Brother'](https://www.envisionreignnetwork.online/2027/01/blog-post_722.html) — Envision Reign Network reports Rev Fr Ejike Mbaka's Enugu crossover plea for Nnamdi Kanu's release before the 2027 election, keeping the mercy appeal distinct from the conviction and pending appeal while hearing the Presidency, IPOB, victims and security agencies.
