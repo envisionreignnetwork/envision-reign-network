@@ -167,3 +167,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Johnson Suleman 27 Prophecies for 2027: 'It Will Happen', Floodgate of Blessing, No Empty Tank](https://www.envisionreignnetwork.online/2027/01/johnson-suleman-27-prophecies-2027-it-will-happen-omega-fire-ministries.html) — Envision Reign Network reports Apostle Johnson Suleman's Omega Fire Ministries crossover declarations for 2027, from open doors and family peace to no spiritual empty tank, with Scripture testing and balance.
+
+
+## Latest Highlight — 1 January 2027
+
+- [Aliko Dangote Refinery Tells Nigeria: Stop Petrol Import Licences Where Local Supply Is Enough — Why Export 20%?](https://www.envisionreignnetwork.online/2027/01/aliko-dangote-refinery-nigeria-petrol-import-licences-local-supply.html) — Envision Reign Network examines Devakumar Edwin's New Year call to restrict petrol import licences where Nigerian refining can meet demand, the crude-supply puzzle behind it, and the competition and pump-price questions families will judge it by.
