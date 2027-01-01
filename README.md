@@ -136,3 +136,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Pastor Chris Oyakhilome Declares 2027 Year of Preservation: Christ Embassy New Year's Eve Word](https://www.envisionreignnetwork.online/2027/01/pastor-chris-oyakhilome-2027-year-of-preservation-christ-embassy-loveworld.html) — Envision Reign Network reports Pastor Chris naming 2027 the Year of Preservation at the Christ Embassy / LoveWorld New Year's Eve service, with the confession “I am preserved, protected and reserved for special use,” its Scriptures, and practical ways to guard health, family, savings and prayer in the new year.
+
+
+## Latest Highlight — 1 January 2027
+- [Wale Oke PFN Warns Nigerians: Do Not Trade Your Future for Small Money in 2027 Election](https://www.envisionreignnetwork.online/2027/01/wale-oke-pfn-warns-nigerians-do-not-trade-future-2027-election-vote-wisely.html) — Envision Reign Network reports Archbishop Francis Wale Oke and PFN urging Nigerians to get their PVC, vote wisely, demand INEC fairness, and refuse small money, while pressing Bola Tinubu's government on security, hardship and the N69.38 trillion 2027 budget.
