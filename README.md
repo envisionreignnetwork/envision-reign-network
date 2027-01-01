@@ -128,3 +128,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 1 January 2027
 - [Bola Tinubu Declares Golden Era, Raises Tax-Free Income to ₦1.2 Million](https://www.envisionreignnetwork.online/2027/01/bola-tinubu-golden-era-tax-free-income-12-million-nigeria-2027.html) — Envision Reign Network examines President Tinubu's New Year promise of tax relief, investment and credible 2027 elections, and asks whether relief will reach Nigerian families in food prices, jobs and security.
+
+
+## Latest Highlight — 1 January 2027
+- [Paul Enenche Dunamis Open Heavens 2027: Eight Declarations Over Nigeria at Abuja Crossover](https://www.envisionreignnetwork.online/2027/01/paul-enenche-dunamis-open-heavens-2027-crossover-abuja-eight-declarations.html) — Envision Reign Network reports Dr Paul Enenche declaring 2027 a year of Open Heavens at the Dunamis Abuja crossover, with eight declarations from restoration to the finisher's mantle, prayers against bloodshed in Nigeria, and a challenge to repair broken altars rather than treat prophecy as an excuse for laziness or corruption.
