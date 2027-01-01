@@ -186,3 +186,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Ejike Mbaka Begs Bola Tinubu Release Nnamdi Kanu Before 2027 Election: 'He Is Our Brother'](https://www.envisionreignnetwork.online/2027/01/blog-post_722.html) — Envision Reign Network reports Rev Fr Ejike Mbaka's Enugu crossover plea for Nnamdi Kanu's release before the 2027 election, keeping the mercy appeal distinct from the conviction and pending appeal while hearing the Presidency, IPOB, victims and security agencies.
+
+
+## Latest Highlight — 1 January 2027
+
+- [DR Congo And M23 Rebel Alliance Agree One Month Humanitarian Pause, But Ituri Ebola Zone Left Out](https://www.envisionreignnetwork.online/2027/01/dr-congo-m23-rebel-alliance-humanitarian-pause-ituri-ebola.html) — Envision Reign Network reports the one-month humanitarian pause agreed in Doha from 31 December 2026, the aid routes it should open in North and South Kivu, and why leaving Ituri's Ebola zone outside still puts families and health workers at risk.
