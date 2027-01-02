@@ -249,3 +249,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 2 January 2027
 - [Five Christians in Afghanistan sentenced to death by Taliban for converting and sharing gospel, appeals rejected](https://www.envisionreignnetwork.online/2027/01/blog-post_665.html) — Envision Reign Network reports the 31 December 2026 Voice of the Martyrs USA account, the rejected appeals, and calls the Church to pray and advocate without inventing names or details.
+
+
+## Latest Highlight — 2 January 2027
+
+- [Alfred Adewale Martins: Catholic Church Has No Preferred Candidate For 2027 Election As Pope Leo XIV Peace Message Warns Politicians](https://www.envisionreignnetwork.online/2027/01/alfred-adewale-martins-catholic-church-no-preferred-candidate-2027-election.html) — Envision Reign Network reports Archbishop Martins refusing any 2027 endorsement at Holy Cross Cathedral, urging voters to test competence and character, unveiling a Catholic observer app, and presenting Pope Leo XIV's peace warning on power, technology and military AI.
