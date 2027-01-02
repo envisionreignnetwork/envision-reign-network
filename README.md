@@ -263,3 +263,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 2 January 2027
 
 - [Kalonzo Musyoka, Eugene Wamalwa Vow January 5 IEBC Protests Over Miru Systems: Drop It Or Kenyans Take Streets](https://www.envisionreignnetwork.online/2027/01/kalonzo-musyoka-eugene-wamalwa-iebc-protests-miru-systems-january-5-kenya.html) — Envision Reign Network reports Kalonzo Musyoka and Eugene Wamalwa warning of January 5 IEBC demonstrations unless Miru Systems is dropped, the register is audited and credible results transmission is guaranteed, while the IEBC, government and court point to January 12 consultations and a frozen Sh14.3bn deal.
+
+
+## Latest Highlight — 2 January 2027
+
+- [Amina Mohammed Ends UN Tenure as Bola Tinubu Says No Height Is Too High for Nigerian Daughters](https://www.envisionreignnetwork.online/2027/01/amina-mohammed-ends-un-tenure-bola-tinubu-no-height-too-high-nigerian-daughters.html) — Envision Reign Network reports Amina Mohammed closing two terms as UN Deputy Secretary-General, President Tinubu hailing her as Nigeria's highest-ranking UN office holder, and the question of what she should do first on returning home.
