@@ -60,6 +60,11 @@ Follow Envision Reign Network on social media for highlights and announcements.
 - [Ahmed Musa Kano Pillars farewell turns on NPFL board before Nepal move](https://www.envisionreignnetwork.online/2026/12/ahmed-musa-kano-pillars-npfl-board-nepal.html) — Ahmed Musa's Kano Pillars farewell is now tied to an NPFL board decision before a possible move to Nepal, in Envision Reign Network's latest highlight.
 
 
+## Latest Highlight — 2 January 2027
+
+- [South Africa confronts Donald Trump over Cuba strikes as Nigeria and Kenya steer clear](https://www.envisionreignnetwork.online/2027/01/south-africa-confronts-donald-trump-cuba-nigeria-kenya-steer-clear.html) — Envision Reign Network compares Pretoria's direct confrontation with Abuja and Nairobi's careful language after the Miami G20, Jimoh Ibrahim's recall, growing US ties and South Africa's AGOA pressure, separating reported fact from unproven motive.
+
+
 ## Latest Highlight — 1 January 2027
 - [Donald Trump Cuba Crackdown: 1954 Communist Control Act Revived Against Castro Supporters in America](https://www.envisionreignnetwork.online/2027/01/blog-post_226.html) — Envision Reign Network examines the revival of the 1954 Communist Control Act in Donald Trump's Cuba crackdown and what it could mean for Castro supporters in America.
 <br><br>**Envision Highlight — 30 December 2026:** [Brian Carn Kingdom City Charlotte Surprise Return: Still A Federal Inmate, But Planning To Preach New Year's Eve?](https://www.envisionreignnetwork.online/2026/12/brian-carn-kingdom-city-charlotte-surprise-return-federal-.html) — Envision Reign Network looks at Brian Carn's surprise Charlotte return, why he sang rather than preached, and the questions surrounding the planned Watch Night service.
