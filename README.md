@@ -232,3 +232,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 ## Latest Highlight — 2 January 2027
 - [Sarah Mullally Archbishop of Canterbury New Year Message 2027: Lonely People Turning to Chatbots — Who Will Sit With Them?](https://www.envisionreignnetwork.online/2027/01/sarah-mullally-archbishop-canterbury-new-year-chatbots-youth.html) — Envision Reign Network reports Archbishop Sarah Mullally's first New Year message since installation, warning that lonely people are turning to chatbots while youth jobs disappear, and pointing to a church bike workshop as practical hope.
+
+
+## Latest Highlight — 2 January 2027
+
+- [Donald Trump Israel Iran Strikes: Mojtaba Khamenei Targeted in Mashhad as Tehran Fires Back](https://www.envisionreignnetwork.online/2027/01/donald-trump-israel-iran-strikes-mojtaba-khamenei-mashhad.html) — Trump and Israel struck Iran, Tehran fired missiles back, Mojtaba Khamenei was reportedly targeted in Mashhad but his fate is not confirmed. Envision separates what is proven from what is still claim.
