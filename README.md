@@ -61,6 +61,9 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 ## Latest Highlight — 2 January 2027
+- [Chibuike Nwaiwu Trabzonspor €40m offer rejected as Fulham lead Premier League chase](https://www.envisionreignnetwork.online/2027/01/chibuike-nwaiwu-trabzonspor-reject-40-million-offer-fulham-super-eagles.html) — Envision Reign Network reports Trabzonspor turning down a reported €40 million record package for Super Eagles defender Chibuike Nwaiwu. Fulham are said to lead Premier League interest, but no official deal has been announced and the Turkish club want to keep him.
+
+## Latest Highlight — 2 January 2027
 
 - [South Africa confronts Donald Trump over Cuba strikes as Nigeria and Kenya steer clear](https://www.envisionreignnetwork.online/2027/01/south-africa-confronts-donald-trump-cuba-nigeria-kenya-steer-clear.html) — Envision Reign Network compares Pretoria's direct confrontation with Abuja and Nairobi's careful language after the Miami G20, Jimoh Ibrahim's recall, growing US ties and South Africa's AGOA pressure, separating reported fact from unproven motive.
 
