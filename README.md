@@ -228,3 +228,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 1 January 2027
 
 - [Bola Tinubu Katsina APC rally crowd shouts 'No, Bamayi'](https://www.envisionreignnetwork.online/2027/01/bola-tinubu-katsina-apc-rally-crowd-no-bamayi-we-dont-want-2027.html) — Envision Reign Network reports the viral Katsina moment when an APC rally crowd rejected another Tinubu term for 2027, what Bamayi means, the NDC signs reported, the other side from APC New Year messages, and why voters must collect PVCs and guard votes peacefully.
+
+
+## Latest Highlight — 2 January 2027
+- [Sarah Mullally Archbishop of Canterbury New Year Message 2027: Lonely People Turning to Chatbots — Who Will Sit With Them?](https://www.envisionreignnetwork.online/2027/01/sarah-mullally-archbishop-canterbury-new-year-chatbots-youth.html) — Envision Reign Network reports Archbishop Sarah Mullally's first New Year message since installation, warning that lonely people are turning to chatbots while youth jobs disappear, and pointing to a church bike workshop as practical hope.
