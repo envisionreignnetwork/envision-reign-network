@@ -245,3 +245,7 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 2 January 2027
 
 - [Donald Trump Israel Iran Strikes: Mojtaba Khamenei Targeted in Mashhad as Tehran Fires Back](https://www.envisionreignnetwork.online/2027/01/donald-trump-israel-iran-strikes-mojtaba-khamenei-mashhad.html) — Trump and Israel struck Iran, Tehran fired missiles back, Mojtaba Khamenei was reportedly targeted in Mashhad but his fate is not confirmed. Envision separates what is proven from what is still claim.
+
+
+## Latest Highlight — 2 January 2027
+- [Five Christians in Afghanistan sentenced to death by Taliban for converting and sharing gospel, appeals rejected](https://www.envisionreignnetwork.online/2027/01/blog-post_665.html) — Envision Reign Network reports the 31 December 2026 Voice of the Martyrs USA account, the rejected appeals, and calls the Church to pray and advocate without inventing names or details.
