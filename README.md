@@ -268,3 +268,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 2 January 2027
 
 - [Amina Mohammed Ends UN Tenure as Bola Tinubu Says No Height Is Too High for Nigerian Daughters](https://www.envisionreignnetwork.online/2027/01/amina-mohammed-ends-un-tenure-bola-tinubu-no-height-too-high-nigerian-daughters.html) — Envision Reign Network reports Amina Mohammed closing two terms as UN Deputy Secretary-General, President Tinubu hailing her as Nigeria's highest-ranking UN office holder, and the question of what she should do first on returning home.
+
+
+## Latest Highlight — 2 January 2027
+
+- [Godfrey Onah, Catholic Bishop of Nsukka, warns election riggers deserve same punishment as coup plotters ahead of 2027 polls](https://www.envisionreignnetwork.online/2027/01/blog-post_6949.html) — Envision Reign Network reports Bishop Onah's New Year warning that manipulating or rigging elections invites anarchy, with a call to obey electoral law before Nigeria's January 16, 2027 polls.
