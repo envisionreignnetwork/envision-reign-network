@@ -61,6 +61,10 @@ Follow Envision Reign Network on social media for highlights and announcements.
 
 
 ## Latest Highlight — 2 January 2027
+- [Borno Landmine Kills Seven Travellers Including Mother and Two Children on Maiduguri-Damasak Road — Was It Meant for Soldiers?](https://www.envisionreignnetwork.online/2027/01/borno-landmine-seven-travellers-mother-children-maiduguri-damasak-road.html) — Envision Reign Network reports the Wednesday 30 December 2026 Tashar Markellu blast that killed seven travellers, separating reported facts from the alleged ISWAP attribution and unconfirmed militia claims, and asking what must change to secure the road before Nigeria's 16 January election.
+
+
+## Latest Highlight — 2 January 2027
 - [Chibuike Nwaiwu Trabzonspor €40m offer rejected as Fulham lead Premier League chase](https://www.envisionreignnetwork.online/2027/01/chibuike-nwaiwu-trabzonspor-reject-40-million-offer-fulham-super-eagles.html) — Envision Reign Network reports Trabzonspor turning down a reported €40 million record package for Super Eagles defender Chibuike Nwaiwu. Fulham are said to lead Premier League interest, but no official deal has been announced and the Turkish club want to keep him.
 
 ## Latest Highlight — 2 January 2027
