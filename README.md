@@ -254,3 +254,8 @@ Follow Envision Reign Network on social media for highlights and announcements.
 ## Latest Highlight — 2 January 2027
 
 - [Alfred Adewale Martins: Catholic Church Has No Preferred Candidate For 2027 Election As Pope Leo XIV Peace Message Warns Politicians](https://www.envisionreignnetwork.online/2027/01/alfred-adewale-martins-catholic-church-no-preferred-candidate-2027-election.html) — Envision Reign Network reports Archbishop Martins refusing any 2027 endorsement at Holy Cross Cathedral, urging voters to test competence and character, unveiling a Catholic observer app, and presenting Pope Leo XIV's peace warning on power, technology and military AI.
+
+
+## Latest Highlight — 2 January 2027
+
+- [Kalonzo Musyoka, Eugene Wamalwa Vow January 5 IEBC Protests Over Miru Systems: Drop It Or Kenyans Take Streets](https://www.envisionreignnetwork.online/2027/01/kalonzo-musyoka-eugene-wamalwa-iebc-protests-miru-systems-january-5-kenya.html) — Envision Reign Network reports Kalonzo Musyoka and Eugene Wamalwa warning of January 5 IEBC demonstrations unless Miru Systems is dropped, the register is audited and credible results transmission is guaranteed, while the IEBC, government and court point to January 12 consultations and a frozen Sh14.3bn deal.
